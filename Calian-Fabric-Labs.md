@@ -31,3 +31,13 @@ Xtk+NqwkY4H7bH+ptSPr0u2Nc7nieoPQK+AEhEbY56Q=
  
 Consumer Group: calian-* 
 (Use the number assigned. i.e. calian-1)
+
+
+
+
+<img width="263" alt="Screenshot 2024-06-19 125130" src="https://github.com/akkleine1986/TorontoCalianLabs/assets/106694447/65661cee-3c8d-418e-963d-6cf2c6ce2c82">
+
+![image](https://github.com/akkleine1986/TorontoCalianLabs/assets/106694447/69c69b2a-37a1-49eb-8f61-b078c4d08cea)
+
+
+![image](https://github.com/akkleine1986/TorontoCalianLabs/assets/106694447/7950e5f3-6b3a-4bee-bf18-02e561b30e22)

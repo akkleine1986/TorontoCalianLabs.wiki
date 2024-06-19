@@ -60,6 +60,11 @@ https://aka.ms/dreams
 
 **Fabric Career Hub**
 https://community.fabric.microsoft.com/t5/custom/page/page-id/CareerHubPage?ocid=fabric24_careerhub_pbi_careerhubblog_clp
+&nbsp;
+&nbsp;
+
+**Build Announcements**
+https://www.microsoft.com/en-us/microsoft-fabric/blog/2024/05/21/unlock-real-time-insights-with-ai-powered-analytics-in-microsoft-fabric/
 
 <img width="263" alt="Screenshot 2024-06-19 125130" src="https://github.com/akkleine1986/TorontoCalianLabs/assets/106694447/65661cee-3c8d-418e-963d-6cf2c6ce2c82">
 
